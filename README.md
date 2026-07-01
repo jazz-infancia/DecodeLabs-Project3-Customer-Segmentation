@@ -16,11 +16,17 @@ This project was developed as part of the DecodeLabs Data Science Internship (Pr
 ---
 
 ## Dataset
-**Dataset Name:** Marketing Campaign Dataset
 
-The dataset contains customer demographic details, income, purchase history, campaign responses, and spending behavior.
+This project uses the **Marketing Campaign Dataset**.
 
----
+Download it from:
+https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis
+
+Place the downloaded `marketing_campaign.csv` file in the project folder before running:
+
+```bash
+python customer_segmentation.py
+```
 
 ## Technologies Used
 - Python
